@@ -1,0 +1,40 @@
+/* App.css - Reset old Vite starter styles */
+/* All styles are now in index.css design system */
+
+.language-selector {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 36px;
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+}
+
+.language-selector select {
+  max-width: 105px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.language-selector option {
+  color: #0f172a;
+}
+
+.language-selector-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .language-selector-label {
+    display: none;
+  }
+}

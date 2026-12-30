@@ -1,0 +1,246 @@
+.dashboard-page {
+  --dashboard-green: #168d59;
+  --dashboard-green-soft: #e9f8ef;
+}
+
+.dashboard-page .dashboard-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 25px 28px !important;
+  border: 1px solid rgba(22, 141, 89, .17) !important;
+  border-radius: 18px !important;
+  background:
+    radial-gradient(ellipse at 92% 10%, rgba(255, 255, 255, .9), transparent 34%),
+    linear-gradient(110deg, #eaf9f0 0%, #f5fbf6 56%, #f1f7ff 100%) !important;
+  box-shadow: 0 8px 26px rgba(27, 77, 52, .06) !important;
+}
+
+.dashboard-page .dashboard-hero h1 {
+  font-size: clamp(1.45rem, 2.4vw, 1.9rem) !important;
+  letter-spacing: -.045em;
+}
+
+.dashboard-page .dashboard-hero p {
+  max-width: 700px;
+  line-height: 1.65;
+}
+
+.dashboard-quick-actions {
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.dashboard-quick-actions .btn {
+  flex-shrink: 0;
+  min-height: 38px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.dashboard-page .dashboard-metrics {
+  align-items: stretch;
+  gap: 12px !important;
+}
+
+.dashboard-page .dashboard-metrics .stat-card {
+  min-width: 0;
+  min-height: 145px;
+  padding: 16px;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(22, 46, 37, .045);
+}
+
+.dashboard-page .dashboard-metrics .stat-card:hover {
+  border-color: rgba(22, 141, 89, .32);
+  box-shadow: 0 9px 22px rgba(22, 46, 37, .09);
+}
+
+.dashboard-admin .dashboard-metrics .stat-value {
+  font-size: clamp(1.35rem, 2vw, 1.8rem);
+  font-weight: 400;
+}
+
+.dashboard-page .dashboard-analytics {
+  align-items: start;
+  gap: 16px !important;
+}
+
+.dashboard-page .dashboard-analytics > .card,
+.dashboard-page .dashboard-panel {
+  min-width: 0;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 16px rgba(22, 46, 37, .045);
+}
+
+.dashboard-page .dashboard-analytics .card-header,
+.dashboard-page .dashboard-panel .card-header {
+  gap: 12px;
+}
+
+.dashboard-admin .dashboard-analytics > .card:first-child {
+  border-top: 3px solid #21a66c;
+}
+
+.dashboard-admin .dashboard-analytics > .card:last-child {
+  border-top: 3px solid #4f9bd9;
+}
+
+.dashboard-page .dashboard-section-title {
+  letter-spacing: -.025em;
+}
+
+.dashboard-parent .dashboard-ward-grid > .card {
+  min-width: 0;
+  border-radius: 15px;
+  box-shadow: 0 5px 17px rgba(22, 46, 37, .05);
+}
+
+.dashboard-page .dashboard-panel {
+  border-top: 3px solid var(--dashboard-green);
+}
+
+.dashboard-page .dashboard-deadline-grid {
+  gap: 12px !important;
+}
+
+.dashboard-page .dashboard-deadline-grid > div {
+  border-radius: 12px;
+}
+
+@media (min-width: 1400px) {
+  .dashboard-admin .dashboard-metrics {
+    grid-template-columns: repeat(9, minmax(0, 1fr)) !important;
+  }
+
+  .dashboard-admin .dashboard-metrics .stat-card {
+    min-height: 118px;
+    padding: 10px 9px;
+    gap: 9px;
+  }
+
+  .dashboard-admin .dashboard-metrics .stat-top {
+    gap: 4px;
+  }
+
+  .dashboard-admin .dashboard-metrics .stat-label {
+    font-size: 0.68rem;
+    font-weight: 400;
+    line-height: 1.25;
+  }
+
+  .dashboard-admin .dashboard-metrics .stat-icon-wrapper {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+  }
+
+  .dashboard-admin .dashboard-metrics .stat-icon-wrapper svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .dashboard-admin .dashboard-metrics .stat-value {
+    font-size: clamp(0.72rem, 0.85vw, 0.95rem);
+    white-space: nowrap;
+  }
+
+  .dashboard-admin .dashboard-metrics .stat-card > div:last-child {
+    flex-wrap: wrap;
+    gap: 4px !important;
+    margin-top: -6px !important;
+  }
+
+  .dashboard-admin .dashboard-metrics .stat-trend {
+    padding: 2px 6px;
+    font-size: 0.64rem;
+  }
+
+  .dashboard-admin .dashboard-metrics .stat-card > div:last-child > span:last-child {
+    font-size: 0.64rem !important;
+    line-height: 1.2;
+  }
+}
+
+@media (min-width: 1050px) and (max-width: 1399px) {
+  .dashboard-admin .dashboard-metrics {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+
+  .dashboard-teacher .dashboard-metrics {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 1049px) {
+  .dashboard-page .dashboard-analytics {
+    grid-template-columns: 1fr !important;
+  }
+
+  .dashboard-page .dashboard-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .dashboard-page {
+    gap: 18px !important;
+  }
+
+  .dashboard-page .dashboard-hero {
+    align-items: flex-start !important;
+    padding: 19px !important;
+  }
+
+  .dashboard-page .dashboard-hero h1 {
+    font-size: 1.35rem !important;
+  }
+
+  .dashboard-page .dashboard-hero > div:first-child > div:first-child {
+    flex-wrap: wrap;
+  }
+
+  .dashboard-quick-actions {
+    justify-content: flex-start;
+    width: 100%;
+    max-width: none;
+    flex-wrap: wrap;
+  }
+
+  .dashboard-quick-actions .btn {
+    flex: 1 1 145px;
+    justify-content: center;
+  }
+
+  .dashboard-page .dashboard-metrics {
+    gap: 9px !important;
+  }
+
+  .dashboard-page .dashboard-metrics .stat-card {
+    min-height: 132px;
+    padding: 13px;
+  }
+
+  .dashboard-page .dashboard-analytics > .card,
+  .dashboard-page .dashboard-panel {
+    padding: 15px;
+  }
+
+  .dashboard-parent .dashboard-ward-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .dashboard-page .dashboard-deadline-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .dashboard-page .dashboard-metrics {
+    grid-template-columns: 1fr !important;
+  }
+}

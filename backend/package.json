@@ -1,0 +1,33 @@
+{
+  "name": "edumanage-backend",
+  "version": "1.0.0",
+  "description": "A modular Node.js + Express backend for the EduManage School Student Management System.",
+  "main": "src/server.js",
+  "scripts": {
+    "prestart": "node scripts/migrate-postgres.js && node scripts/migrate-location-columns.js",
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "test:db": "node scripts/test-db.js",
+    "migrate:postgres": "node scripts/migrate-postgres.js",
+    "migrate:teacher-passwords": "node scripts/migrate-teacher-passwords.js",
+    "test:access-request-validation": "node --test test/access-request-validation.test.js",
+    "test:homework-validation": "node --test test/homework-validation.test.js",
+    "test:temporary-password": "node --test test/temporary-password.test.js",
+    "test:student-bulk-validation": "node --test test/student-bulk-validation.test.js",
+    "test:locations": "node --test test/locations.test.js test/location-validation.test.js",
+    "test:auth-middleware": "node scripts/test-auth-middleware.js",
+    "test:user-creation": "node scripts/test-user-creation.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "nodemailer": "^10.6.0",
+    "pg": "^8.23.1"
+  }
+}

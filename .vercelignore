@@ -1,0 +1,11 @@
+.vercel-local.env
+.vercel
+.git
+node_modules
+**/node_modules
+dist
+**/dist
+.env
+.env.*
+!.env.example
+frontend/android
